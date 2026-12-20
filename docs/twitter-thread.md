@@ -43,7 +43,7 @@ That is a latency and robustness signal.
 **5/7**
 Using an explicit acceptance-based score, all three arms score 100/100.
 
-Each arm passed 4/4 equally weighted visible tasks. This is a task-level acceptance score, not a blind reviewer judgment.
+Each arm passed 4/4 equally weighted visible tasks. Higher is better for this score. It is a task-level acceptance score, not a blind reviewer judgment.
 
 **6/7**
 Swarms also ran more visible verification tests on average.

@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="642" viewBox="0 0 1200 642" role="img" aria-labelledby="title desc">
-  <title id="title">Northstar evidence scorecard</title>
-  <desc id="desc">The provisional general quality score is 100 out of 100 for every arm because each passed all four visible tasks. Average visible code verification tests were 10.7 for Neon Solo, 13.7 for Neon Swarm, and 12.7 for Neon–Helium Swarm. Blind reviewer quality scores and token telemetry were not collected.</desc>
-  <rect width="1200" height="642" fill="#fbfaf7"/>
-  <text x="70" y="64" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700" fill="#172033">Evidence scorecard</text>
-  <text x="70" y="96" font-family="Inter,Arial,sans-serif" font-size="17" fill="#5b6475">Repetition 2 · visible outcomes and measurement coverage</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">Northstar measured scorecard</title>
+  <desc id="desc">The provisional general quality score is 100 out of 100 for every arm because each passed all four visible tasks. Higher is better for this acceptance score. Average visible code verification tests were 10.7 for Neon Solo, 13.7 for Neon Swarm, and 12.7 for Neon–Helium Swarm.</desc>
+  <rect width="1200" height="430" fill="#fbfaf7"/>
+  <text x="70" y="64" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700" fill="#172033">Measured scorecard</text>
+  <text x="70" y="96" font-family="Inter,Arial,sans-serif" font-size="17" fill="#5b6475">Repetition 2 · higher is better for the acceptance score</text>
   <line x1="70" y1="125" x2="1130" y2="125" stroke="#d7dce5" stroke-width="2"/>
   <g font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#5b6475">
     <text x="70" y="160">Measure</text><text x="580" y="160" text-anchor="middle">Neon Solo</text><text x="805" y="160" text-anchor="middle">Neon Swarm</text><text x="1030" y="160" text-anchor="middle">Neon–Helium</text>
@@ -18,16 +18,8 @@
     <text x="580" y="310" text-anchor="middle" font-size="24" font-weight="700" fill="#237a78">4/4 · 100%</text><text x="805" y="310" text-anchor="middle" font-size="24" font-weight="700" fill="#237a78">4/4 · 100%</text><text x="1030" y="310" text-anchor="middle" font-size="24" font-weight="700" fill="#237a78">4/4 · 100%</text>
 
     <rect x="70" y="349" width="1060" height="72" rx="12" fill="#fff3d8"/>
-    <text x="95" y="379" font-weight="700">Visible code tests</text><text x="95" y="403" font-size="14" fill="#697386">Average tests executed per code task</text>
+    <text x="95" y="379" font-weight="700">Visible code tests</text><text x="95" y="403" font-size="14" fill="#697386">Verification activity · not a quality score</text>
     <text x="580" y="392" text-anchor="middle" font-size="24" font-weight="700" fill="#b26d36">10.7</text><text x="805" y="392" text-anchor="middle" font-size="24" font-weight="700" fill="#b26d36">13.7</text><text x="1030" y="392" text-anchor="middle" font-size="24" font-weight="700" fill="#b26d36">12.7</text>
-
-    <rect x="70" y="431" width="1060" height="72" rx="12" fill="#f0eef2"/>
-    <text x="95" y="461" font-weight="700">Blind quality score</text><text x="95" y="485" font-size="14" fill="#697386">Independent rubric score</text>
-    <text x="580" y="474" text-anchor="middle" font-size="21" font-weight="700" fill="#697386">Not collected</text><text x="805" y="474" text-anchor="middle" font-size="21" font-weight="700" fill="#697386">Not collected</text><text x="1030" y="474" text-anchor="middle" font-size="21" font-weight="700" fill="#697386">Not collected</text>
-
-    <rect x="70" y="513" width="1060" height="72" rx="12" fill="#f0eef2"/>
-    <text x="95" y="543" font-weight="700">Token telemetry</text><text x="95" y="567" font-size="14" fill="#697386">Complete provider totals</text>
-    <text x="580" y="556" text-anchor="middle" font-size="21" font-weight="700" fill="#697386">Unavailable</text><text x="805" y="556" text-anchor="middle" font-size="21" font-weight="700" fill="#697386">Unavailable</text><text x="1030" y="556" text-anchor="middle" font-size="21" font-weight="700" fill="#697386">Unavailable</text>
   </g>
-  <text x="70" y="620" font-family="Inter,Arial,sans-serif" font-size="14" fill="#697386">* Acceptance-based score only. It is not a blind reviewer quality score.</text>
+  <text x="70" y="420" font-family="Inter,Arial,sans-serif" font-size="13" fill="#697386">* Acceptance-based score only. It is not a blind reviewer quality score.</text>
 </svg>

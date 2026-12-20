@@ -50,7 +50,7 @@ The code figures average the three code tasks. The UI track remains separate bec
 
 ![Northstar evidence scorecard](assets/scorecard.svg)
 
-*Figure 3. All arms passed their visible task runs. The benchmark did not collect a blind quality score.*
+*Figure 3. Acceptance-based quality score and observed verification activity. Higher is better for the score.*
 
 Neon Solo was fastest on all four tasks in the second repetition. Neon–Helium Swarm was about 18 percent faster than homogeneous Neon Swarm on the code tasks. It was still about 51 percent slower than Solo on those tasks.
 
@@ -66,7 +66,7 @@ The second Neon Swarm UI run completed successfully, but took 610 seconds. The f
 
 To include a general score without fabricating a reviewer assessment, we define a provisional acceptance-based quality score. The four tasks receive equal weight. A task passes when its reported visible acceptance checks pass.
 
-All three arms completed 4 of 4 visible task runs successfully. Under this explicit definition, every arm scores **100/100**.
+All three arms completed 4 of 4 visible task runs successfully. Under this explicit definition, every arm scores **100/100**. Higher is better for this score.
 
 This score measures visible acceptance coverage. It is not a nuanced quality judgment. The benchmark did not collect a blind reviewer score, so that remains a separate measurement gap. The visible code-test averages show verification breadth, while the score shows task-level acceptance.
 
