@@ -1,41 +1,27 @@
-# Short Twitter Thread
+# X Post & Short Thread
 
-![Northstar benchmark runtime comparison](assets/twitter-card.svg)
+![Average runtime across 4 agent tasks](assets/twitter-card.png)
 
-*Social card. Solo was fastest in repetition two.*
+*Upload `docs/assets/twitter-card.png` (2400×1520) on Post 1.*
 
-**1/4**
-Does a swarm actually make an agent faster?
+**1/3**
+"Should you run an agent swarm for everyday coding tasks?"
 
-We ran the same four tasks three ways:
+We tested the same 4 tasks three ways.
 
-• Neon Solo
-• Neon Swarm
-• Neon–Helium Swarm
+Solo beat both swarms on speed.
 
-**2/4**
-The answer was simple.
+Neon–Helium was the faster swarm (237s vs 330s), mostly because a homogeneous Neon swarm hit 610s on the UI task.
 
-Solo was fastest.
+**2/3**
+All 12/12 runs passed visible checks, and the swarms wrote more verification tests.
 
-Average runtime:
+That is not proof of higher quality yet — we did not run hidden acceptance tests or blind scoring, and runs launched concurrently on a shared provider.
 
-• Solo: 175 s
-• Neon–Helium: 237 s
-• Neon Swarm: 330 s
+**3/3**
+Takeaway so far:
 
-**3/4**
-The swarm did add more visible verification work.
+Start with a strong solo agent for scoped tasks. Use a heterogeneous swarm (strong coordinator + fast workers) when extra verification is worth the time.
 
-That does not prove better quality.
-
-Every arm passed its visible checks, but we did not run hidden acceptance tests or a blind reviewer score.
-
-**4/4**
-The useful conclusion:
-
-Start with a strong Solo agent for small tasks. Use a swarm when the extra coordination and verification are worth the time.
-
-Full benchmark, charts, and caveats ↓
-
+Full writeup & raw data:
 https://github.com/DaSandner/northstar-agent-benchmark/blob/main/docs/blogpost.md
