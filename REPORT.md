@@ -22,4 +22,4 @@ We will record correctness, reviewer score, wall time, total input/output/reason
 
 ## Current status
 
-Baseline frozen at commit `8c05f39129f3d919a100a5a89ec61f02c275d130`. Pilot results are not available yet.
+Baseline frozen at commit `8c05f39129f3d919a100a5a89ec61f02c275d130`. The first pilot is complete with one timeout in the Neon Swarm UI arm. See `benchmark/results/pilot-2026-12-20.md` for the table and limitations.
