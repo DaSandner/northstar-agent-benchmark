@@ -3,7 +3,7 @@
 **1/7**
 What does a swarm really add?
 
-We compared three execution strategies in a small fictional Northstar benchmark:
+We compared three execution strategies in a small benchmark on a fictional Northstar project:
 
 • Neon Solo
 • Neon Swarm
@@ -12,9 +12,7 @@ We compared three execution strategies in a small fictional Northstar benchmark:
 Four tasks, fresh worktrees, three code tasks plus a UI track.
 
 **2/7**
-The result from repetition two is clear:
-
-Neon Solo was fastest.
+In repetition two, Neon Solo was fastest.
 
 Average runtime across four tasks:
 
@@ -22,15 +20,17 @@ Average runtime across four tasks:
 • Neon Swarm: 330 s
 • Neon–Helium Swarm: 237 s
 
+All three arms ran concurrently against a shared provider pool, so contention may have affected wall time.
+
 **3/7**
-Across the three code tasks, Neon–Helium Swarm was about 18% faster than Neon Swarm.
+Across the three code tasks, Neon–Helium Swarm took about 18% less time than Neon Swarm.
 
-It was still about 51% slower than Solo.
+It still took about 51% more time than Solo.
 
-The faster swarm still did not beat a strong individual agent on throughput.
+The faster swarm did not beat a strong individual agent on throughput in this repetition.
 
 **4/7**
-The difference was especially visible on UI work:
+UI runtimes were:
 
 • Solo: 313 s
 • Neon Swarm: 610 s
@@ -38,33 +38,29 @@ The difference was especially visible on UI work:
 
 The first pilot UI run was stopped manually after exceeding the other UI runs.
 
-That is a latency observation, with shared-provider contention still possible.
+This is a latency observation, not proof of general UI inferiority.
 
 **5/7**
 Using an explicit acceptance-based score, all three arms score 100/100.
 
-Each arm passed 4/4 equally weighted visible tasks. Higher is better for this score. It is a task-level acceptance score, not a blind reviewer judgment.
+Each arm reported passing 4/4 equally weighted visible tasks. Higher is better for this score.
+
+It is an acceptance proxy, not a blind quality judgment.
 
 **6/7**
-Swarms also ran more visible verification tests on average.
+Visible verification activity was higher on average for the swarm code runs.
 
-What we could not measure reliably:
+But the checks differed by arm. The UI viewport evidence also varied, so those results are not perfectly like-for-like.
 
-• complete input and output tokens
-• reasoning tokens
-• numeric quota units
-
-Quota was only visible as a coarse, shared remaining percentage.
-
-So we make no token or cost claims.
+We could not measure complete tokens or numeric quota units.
 
 **7/7**
 Conclusion:
 
-Solo was fastest.
-Neon–Helium was the stronger swarm.
-The current swarm advantage is verification breadth.
+Solo was fastest in this repetition.
+Neon–Helium was the faster swarm.
+A quality advantage remains unproven.
 
-Next step: hidden tests, blind UI evaluation, and complete provider telemetry.
+Next step: hidden tests, blind UI evaluation, serialized runs, and complete provider telemetry.
 
 https://github.com/DaSandner/northstar-agent-benchmark
