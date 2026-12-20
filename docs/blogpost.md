@@ -19,7 +19,7 @@ We used a fictional project called Northstar with four frozen tasks.
 - Three tasks covered code work
 - One task covered a responsive UI track
 - Every run started in a fresh worktree
-- The UI task was checked at 1280×800 and 390×844
+- The UI task specified 1280×800 and 390×844 target viewports. Recorded verification methods varied by arm
 - The second repetition included twelve runs
 
 We compared three arms.
@@ -32,7 +32,7 @@ We compared three arms.
 - **Neon Swarm** with a Neon coordinator and Neon workers
 - **Neon–Helium Swarm** with a Neon coordinator and Helium workers
 
-All twelve runs passed their reported visible checks. The candidates stayed in isolated worktrees. Visible test counts came from each run and therefore do not form a common quality score.
+All twelve runs reported passing visible checks. These were arm-specific checks, not hidden evaluator results. The candidates stayed in isolated worktrees. Visible test counts came from each run and therefore do not form a common quality score.
 
 ## The runtimes
 
@@ -52,13 +52,9 @@ The code figures average the three code tasks. The UI track remains separate bec
 
 *Figure 3. Acceptance-based quality score and observed verification activity. Higher is better for the score.*
 
-![Quality score versus runtime quadrant](assets/quality-runtime-quadrant.svg)
+Neon Solo was fastest on all four tasks in the second repetition. Neon–Helium Swarm took about 18 percent less time than homogeneous Neon Swarm on the code tasks. It was still about 51 percent slower than Solo on those tasks.
 
-*Figure 4. Quality-runtime quadrant. The score ties because all arms passed the four visible tasks.*
-
-Neon Solo was fastest on all four tasks in the second repetition. Neon–Helium Swarm was about 18 percent faster than homogeneous Neon Swarm on the code tasks. It was still about 51 percent slower than Solo on those tasks.
-
-The Neon Swarm UI run took 610 seconds. Neon Solo took 313 seconds and Neon–Helium Swarm took 366 seconds. The homogeneous Neon UI run also timed out in the first pilot. Together, these observations indicate a latency and robustness risk.
+The Neon Swarm UI run took 610 seconds. Neon Solo took 313 seconds and Neon–Helium Swarm took 366 seconds. The homogeneous Neon UI run was stopped manually in the first pilot after exceeding the other UI runs' duration. Together, these observations indicate a latency observation, with shared-provider contention as another possible contributor.
 
 ## What holds across the two repetitions
 
@@ -72,7 +68,7 @@ To include a general score without fabricating a reviewer assessment, we define 
 
 All three arms completed 4 of 4 visible task runs successfully. Under this explicit definition, every arm scores **100/100**. Higher is better for this score.
 
-This score measures visible acceptance coverage. It is not a nuanced quality judgment. The benchmark did not collect a blind reviewer score, so that remains a separate measurement gap. The visible code-test averages show verification breadth, while the score shows task-level acceptance.
+This score measures visible acceptance coverage. It is not a nuanced quality judgment. The benchmark did not collect a blind reviewer score, so quality remains unmeasured beyond visible acceptance. The visible code-test averages show verification breadth, while the score shows task-level acceptance.
 
 ## What the swarm did add
 
@@ -95,7 +91,7 @@ In this setup, a swarm was a verification pattern with additional time overhead.
 
 The homogeneous swarm was slowest on small, clearly bounded tasks. The hybrid swarm reduced that disadvantage while still trailing the Solo agent. The most plausible explanation is coordination overhead from task assignment, questions, integration, and verification. This benchmark does not yet measure those overhead components separately.
 
-For small tasks with a clear change surface, these results favor a strong Solo agent with targeted review. For larger or riskier tasks, a swarm's additional verification effort may still be worthwhile when the task has enough parallelism and the cost of errors is high enough.
+For small tasks with a clear change surface, these results support starting with a strong Solo agent. Targeted review was not tested as a separate arm. For larger or riskier tasks, a swarm's additional verification effort may still be worthwhile when the task has enough parallelism and the cost of errors is high enough.
 
 ## What the next benchmark needs
 
@@ -116,7 +112,7 @@ For this small fictional benchmark, the preliminary summary is:
 - **The visible swarm advantage was verification breadth, not throughput.**
 - **Token and cost claims require better provider telemetry.**
 
-The next useful step is not a larger claim. It is another measurement round with complete telemetry, hidden tests, and a blind UI evaluation.
+All twelve repetition-two runs were launched within roughly 67 seconds against a shared provider pool, so concurrency may have affected wall time. The next useful step is not a larger claim. It is another measurement round with complete telemetry, hidden tests, and a blind UI evaluation.
 
 ---
 

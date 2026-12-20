@@ -27,7 +27,7 @@ Across the three code tasks, Neon–Helium Swarm was about 18% faster than Neon 
 
 It was still about 51% slower than Solo.
 
-The best swarm was faster than the homogeneous swarm, but it did not beat a strong individual agent on throughput.
+The faster swarm still did not beat a strong individual agent on throughput.
 
 **4/7**
 The difference was especially visible on UI work:
@@ -36,9 +36,9 @@ The difference was especially visible on UI work:
 • Neon Swarm: 610 s
 • Neon–Helium Swarm: 366 s
 
-Neon Swarm also timed out on UI in the first pilot.
+The first pilot UI run was stopped manually after exceeding the other UI runs.
 
-That is a latency and robustness signal.
+That is a latency observation, with shared-provider contention still possible.
 
 **5/7**
 Using an explicit acceptance-based score, all three arms score 100/100.

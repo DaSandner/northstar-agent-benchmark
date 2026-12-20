@@ -16,13 +16,13 @@
   </g>
   <g font-family="Inter,Arial,sans-serif" font-size="15" fill="#fff">
     <rect x="255" y="190" width="173.65" height="27" rx="6" fill="#237a78"/><text x="439" y="210" fill="#172033">129 s</text>
-    <rect x="255" y="320" width="421.15" height="27" rx="6" fill="#d4774c"/><text x="686" y="340" fill="#172033">313 s</text>
+    <rect x="255" y="320" width="421.15" height="27" rx="6" fill="#237a78"/><text x="686" y="340" fill="#172033">313 s</text>
     <rect x="255" y="450" width="235.58" height="27" rx="6" fill="#237a78"/><text x="500" y="470" fill="#172033">175 s</text>
-    <rect x="255" y="225" width="318.85" height="27" rx="6" fill="#d4774c"/><text x="500" y="245" fill="#172033">237 s</text>
-    <rect x="255" y="355" width="821.54" height="27" rx="6" fill="#8b5fbf"/><text x="1087" y="375" fill="#172033">610 s</text>
+    <rect x="255" y="225" width="318.85" height="27" rx="6" fill="#d4774c"/><text x="584" y="245" fill="#172033">237 s</text>
+    <rect x="255" y="355" width="821.54" height="27" rx="6" fill="#d4774c"/><text x="1087" y="375" fill="#172033">610 s</text>
     <rect x="255" y="485" width="444.23" height="27" rx="6" fill="#d4774c"/><text x="714" y="505" fill="#172033">330 s</text>
     <rect x="255" y="260" width="261.15" height="27" rx="6" fill="#8b5fbf"/><text x="526" y="280" fill="#172033">194 s</text>
-    <rect x="255" y="390" width="492.69" height="27" rx="6" fill="#237a78"/><text x="760" y="410" fill="#172033">366 s</text>
+    <rect x="255" y="390" width="492.69" height="27" rx="6" fill="#8b5fbf"/><text x="760" y="410" fill="#172033">366 s</text>
     <rect x="255" y="520" width="318.85" height="27" rx="6" fill="#8b5fbf"/><text x="584" y="540" fill="#172033">237 s</text>
   </g>
   <g font-family="Inter,Arial,sans-serif" font-size="15" fill="#172033">

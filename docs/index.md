@@ -13,7 +13,7 @@ The pilot has four tasks across two tracks.
 | 003 | Code | Status reporting |
 | 004 | UI | Responsive dashboard and accessibility |
 
-The model arms are Neon Solo, Neon Swarm, and Neon with Helium workers. Every run starts from the same commit, uses a fresh worktree, and is evaluated with hidden tests outside the agent workspace.
+The model arms are Neon Solo, Neon Swarm, and Neon with Helium workers. Every run starts from the same commit, uses a fresh worktree. The current pilot reports visible checks only. Hidden evaluator tests are planned but were not run.
 
 ## Status
 
