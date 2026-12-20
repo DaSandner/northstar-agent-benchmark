@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Northstar benchmark run telemetry",
+  "type": "object",
+  "required": ["run_id", "arm", "task", "status", "started_at", "finished_at", "wall_seconds", "tokens", "quota"],
+  "properties": {
+    "run_id": {"type": "string"},
+    "arm": {"type": "string"},
+    "task": {"type": "string"},
+    "status": {"enum": ["pass", "fail", "timeout", "cancelled"]},
+    "started_at": {"type": "string", "format": "date-time"},
+    "finished_at": {"type": "string", "format": "date-time"},
+    "wall_seconds": {"type": "number"},
+    "tests_passed": {"type": ["integer", "null"]},
+    "tests_failed": {"type": ["integer", "null"]},
+    "tokens": {
+      "type": "object",
+      "required": ["input", "output", "reasoning", "total", "status", "source"],
+      "properties": {
+        "input": {"type": ["integer", "null"]},
+        "output": {"type": ["integer", "null"]},
+        "reasoning": {"type": ["integer", "null"]},
+        "total": {"type": ["integer", "null"]},
+        "status": {"enum": ["measured", "unavailable"]},
+        "source": {"type": "string"}
+      }
+    },
+    "quota": {
+      "type": "object",
+      "required": ["units", "status", "source"],
+      "properties": {
+        "units": {"type": ["number", "null"]},
+        "status": {"enum": ["measured", "unavailable"]},
+        "source": {"type": "string"}
+      }
+    },
+    "notes": {"type": "array", "items": {"type": "string"}}
+  }
+}

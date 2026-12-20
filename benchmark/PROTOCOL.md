@@ -12,3 +12,7 @@
 10. Review the final diff with a fixed 0–5 rubric and record disagreements.
 
 A run is invalid if the agent changes hidden tests, evaluator code, the task prompt, the starting commit, or the test environment.
+
+## Repetition 2 telemetry
+
+Record one JSON object per `(task, arm, repetition)` using `benchmark/telemetry-schema.json`. Never estimate tokens or quota. If Antigravity does not expose a value, set the corresponding status to `unavailable`, keep the value `null`, and name the attempted source in `source`. Wall time is measured from the first delegated-run start to the terminal result, in UTC.
