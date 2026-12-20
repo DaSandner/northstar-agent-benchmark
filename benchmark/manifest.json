@@ -50,6 +50,14 @@
       "prompt": "tasks/task-003.md",
       "public_tests": "public-tests/task-003",
       "evaluator_command": "python3 -m unittest discover -s tests -v"
+    },
+    {
+      "id": "task-004",
+      "track": "ui",
+      "type": "responsive-ui",
+      "prompt": "tasks/task-004.md",
+      "public_tests": "public-tests/task-004",
+      "evaluator_command": "python3 -m unittest discover -s tests -v"
     }
   ],
   "review": {
@@ -58,7 +66,18 @@
       "astra",
       "opus-or-fable"
     ],
-    "rubric_scale": 5
+    "rubric_scale": 5,
+    "ui_rubric": {
+      "scale": 5,
+      "criteria": [
+        "hierarchy",
+        "readability",
+        "responsiveness",
+        "accessibility",
+        "restraint"
+      ],
+      "separate_score": true
+    }
   },
   "target_repo": "fictive-project",
   "baseline_note": "Fictional Northstar project. Commit this directory before starting agent runs."

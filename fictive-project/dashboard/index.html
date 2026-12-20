@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Northstar Projects</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div><p class="eyebrow">NORTHSTAR</p><h1>Projects</h1></div>
+      <button id="new-project" type="button">New project</button>
+    </header>
+    <section class="toolbar" aria-label="Project filters">
+      <label>Search <input id="search" type="search" placeholder="Find a project"></label>
+      <label>Status <select id="status"><option value="all">All</option><option>active</option><option>blocked</option><option>archived</option></select></label>
+    </section>
+    <section id="project-list" class="project-list" aria-live="polite"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

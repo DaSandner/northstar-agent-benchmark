@@ -1,0 +1,22 @@
+# Northstar Agent Benchmark
+
+Northstar is a fictional project used to compare three agent execution strategies under controlled conditions.
+
+## Current pilot
+
+The pilot has four tasks across two tracks.
+
+| Task | Track | Focus |
+| --- | --- | --- |
+| 001 | Code | Search ranking |
+| 002 | Code | Idempotent snapshot merge |
+| 003 | Code | Status reporting |
+| 004 | UI | Responsive dashboard and accessibility |
+
+The model arms are Neon Solo, Neon Swarm, and Neon with Helium workers. Every run starts from the same commit, uses a fresh worktree, and is evaluated with hidden tests outside the agent workspace.
+
+## Status
+
+The repository currently contains the frozen benchmark design and baseline project. Results will be added here after the pilot runs. UI scores will remain separate from code correctness scores.
+
+See the [full protocol](../benchmark/PROTOCOL.md), [task manifest](../benchmark/manifest.json), and [task prompts](../benchmark/tasks/).
