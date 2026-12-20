@@ -22,4 +22,4 @@ We will record correctness, reviewer score, wall time, total input/output/reason
 
 ## Current status
 
-Baseline frozen at commit `8c05f39129f3d919a100a5a89ec61f02c275d130`. The first pilot is complete with one timeout in the Neon Swarm UI arm. See `benchmark/results/pilot-2026-12-20.md` for the table and limitations.
+Baseline frozen at commit `8c05f39129f3d919a100a5a89ec61f02c275d130`. Repetition 2 is complete with all 12 runs passing their reported visible checks. See `benchmark/results/pilot-2026-12-20-repetition-2.md` for the measured table and telemetry limits. The first pilot remains at `benchmark/results/pilot-2026-12-20.md`.
