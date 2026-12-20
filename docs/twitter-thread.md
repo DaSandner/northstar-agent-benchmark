@@ -1,22 +1,37 @@
 # Short Twitter Thread
 
-**1/3**
-We ran a small Northstar benchmark comparing Neon Solo, Neon Swarm, and Neon–Helium Swarm.
+**1/4**
+Does a swarm actually make an agent faster?
 
-Result: Solo was fastest. Neon–Helium was the faster swarm.
+We ran the same four tasks three ways:
 
-**2/3**
-Average runtime across four tasks:
+• Neon Solo
+• Neon Swarm
+• Neon–Helium Swarm
+
+**2/4**
+The answer was simple.
+
+Solo was fastest.
+
+Average runtime:
 
 • Solo: 175 s
+• Neon–Helium: 237 s
 • Neon Swarm: 330 s
-• Neon–Helium Swarm: 237 s
 
-All three arms passed the visible task checks.
+**3/4**
+The swarm did add more visible verification work.
 
-**3/3**
-The current data shows a runtime trade-off, not a proven quality advantage.
+That does not prove better quality.
 
-Full methodology, score definition, charts, and limitations:
+Every arm passed its visible checks, but we did not run hidden acceptance tests or a blind reviewer score.
+
+**4/4**
+The useful conclusion:
+
+Start with a strong Solo agent for small tasks. Use a swarm when the extra coordination and verification are worth the time.
+
+Full benchmark, charts, and caveats ↓
 
 https://github.com/DaSandner/northstar-agent-benchmark/blob/main/docs/blogpost.md
