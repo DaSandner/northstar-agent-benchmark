@@ -1,5 +1,9 @@
 # Short Twitter Thread
 
+![Northstar benchmark runtime comparison](assets/twitter-card.svg)
+
+*Social card. Solo was fastest in repetition two.*
+
 **1/4**
 Does a swarm actually make an agent faster?
 

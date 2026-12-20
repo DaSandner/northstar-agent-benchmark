@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Northstar benchmark social card</title>
+<desc id="desc">A comparison of average runtime for Neon Solo at 175 seconds, Neon–Helium Swarm at 237 seconds, and Neon Swarm at 330 seconds. Solo was fastest.</desc>
+<rect width="1600" height="900" fill="#101827"/>
+<circle cx="1400" cy="-50" r="360" fill="#1d3557" opacity=".55"/><circle cx="1500" cy="800" r="400" fill="#172b46" opacity=".55"/>
+<text x="100" y="115" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="3" fill="#75d1c9">NORTHSTAR BENCHMARK · REPETITION 2</text>
+<text x="100" y="205" font-family="Inter,Arial,sans-serif" font-size="68" font-weight="800" fill="#ffffff">Does a swarm</text>
+<text x="100" y="280" font-family="Inter,Arial,sans-serif" font-size="68" font-weight="800" fill="#ffffff">actually make agents faster?</text>
+<text x="100" y="350" font-family="Inter,Arial,sans-serif" font-size="26" fill="#b7c3d4">Four tasks · three execution strategies · visible checks passed</text>
+<line x1="100" y1="410" x2="1500" y2="410" stroke="#34455d" stroke-width="2"/>
+<text x="100" y="470" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" fill="#b7c3d4">AVERAGE RUNTIME · LOWER IS FASTER</text>
+<g font-family="Inter,Arial,sans-serif" font-size="28" fill="#ffffff">
+ <text x="100" y="550" font-weight="700">Neon Solo</text><text x="100" y="625" font-weight="700">Neon–Helium Swarm</text><text x="100" y="700" font-weight="700">Neon Swarm</text>
+</g>
+<g>
+ <rect x="390" y="520" width="250" height="38" rx="19" fill="#31b3a5"/><rect x="390" y="595" width="339" height="38" rx="19" fill="#a77bd1"/><rect x="390" y="670" width="471" height="38" rx="19" fill="#e08a5d"/>
+</g>
+<g font-family="Inter,Arial,sans-serif" font-size="28" font-weight="800" fill="#ffffff"><text x="665" y="550">175 s</text><text x="754" y="625">237 s</text><text x="886" y="700">330 s</text></g>
+<rect x="100" y="770" width="1400" height="1" fill="#34455d"/>
+<text x="100" y="830" font-family="Inter,Arial,sans-serif" font-size="26" fill="#ffffff">Solo was fastest. Neon–Helium was the faster swarm.</text>
+<text x="100" y="868" font-family="Inter,Arial,sans-serif" font-size="20" fill="#8fa1b8">Full methodology and caveats in the linked article.</text>
+</svg>
