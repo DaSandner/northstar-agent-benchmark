@@ -17,6 +17,6 @@ The model arms are Neon Solo, Neon Swarm, and Neon with Helium workers. Every ru
 
 ## Status
 
-The repository currently contains the frozen benchmark design and baseline project. The first pilot results are available in [pilot-2026-12-20](../benchmark/results/pilot-2026-12-20.md). Repetition 2 results are available in [pilot-2026-12-20-repetition-2](../benchmark/results/pilot-2026-12-20-repetition-2.md). UI scores remain separate from code correctness scores.
+The repository currently contains the frozen benchmark design and baseline project. The first pilot results are available in [pilot-2026-12-20](../benchmark/results/pilot-2026-12-20.md). Repetition 2 results are available in [pilot-2026-12-20-repetition-2](../benchmark/results/pilot-2026-12-20-repetition-2.md). UI scores remain separate from code correctness scores. The [blogpost draft](blogpost-draft.md) summarizes the comparison and its limits.
 
 See the [full protocol](../benchmark/PROTOCOL.md), [task manifest](../benchmark/manifest.json), and [task prompts](../benchmark/tasks/).
