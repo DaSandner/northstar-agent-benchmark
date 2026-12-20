@@ -62,11 +62,13 @@ Absolute runtimes varied between repetitions. Neon Swarm was still the slowest c
 
 The second Neon Swarm UI run completed successfully, but took 610 seconds. The first UI timeout and this runtime should be documented as an operational risk. They do not prove general UI inferiority for the model.
 
-## What counts as a score here
+## General quality score
 
-All three arms completed 4 of 4 visible task runs successfully. That is a 100 percent visible pass rate for each arm. It is an outcome score for the checks we ran, not a general quality score.
+To include a general score without fabricating a reviewer assessment, we define a provisional acceptance-based quality score. The four tasks receive equal weight. A task passes when its reported visible acceptance checks pass.
 
-The benchmark did not collect a blind reviewer score. We therefore do not assign one after the fact. The visible code-test averages show verification breadth, while the missing blind score remains an explicit measurement gap.
+All three arms completed 4 of 4 visible task runs successfully. Under this explicit definition, every arm scores **100/100**.
+
+This score measures visible acceptance coverage. It is not a nuanced quality judgment. The benchmark did not collect a blind reviewer score, so that remains a separate measurement gap. The visible code-test averages show verification breadth, while the score shows task-level acceptance.
 
 ## What the swarm did add
 

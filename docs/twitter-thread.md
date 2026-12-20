@@ -41,9 +41,9 @@ Neon Swarm also timed out on UI in the first pilot.
 That is a latency and robustness signal.
 
 **5/7**
-All 12 runs passed their reported visible checks. That is 4/4 per arm, or a 100% visible pass rate.
+Using an explicit acceptance-based score, all three arms score 100/100.
 
-That is an acceptance result, not a general quality score. We did not collect a blind reviewer score.
+Each arm passed 4/4 equally weighted visible tasks. This is a task-level acceptance score, not a blind reviewer judgment.
 
 **6/7**
 Swarms also ran more visible verification tests on average.
