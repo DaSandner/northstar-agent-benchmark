@@ -26,7 +26,7 @@ We compared three arms.
 
 ![Northstar benchmark structure](assets/benchmark-setup.svg)
 
-*Figure 2. Each task ran from the same frozen setup in an isolated worktree.*
+*Figure 1. Each task ran from the same frozen setup in an isolated worktree.*
 
 - **Neon Solo** with one Gemini 4 Neon agent
 - **Neon Swarm** with a Neon coordinator and Neon workers
@@ -38,7 +38,7 @@ All twelve runs passed their reported visible checks. The candidates stayed in i
 
 ![Average runtime by execution arm](assets/runtime-comparison.svg)
 
-*Figure 1. Average runtime in seconds for repetition two. Lower is faster.*
+*Figure 2. Average runtime in seconds for repetition two. Lower is faster.*
 
 | Arm | Code tasks on average | UI task | All four tasks on average |
 | --- | ---: | ---: | ---: |
@@ -47,6 +47,10 @@ All twelve runs passed their reported visible checks. The candidates stayed in i
 | Neon–Helium Swarm | 194 s | 366 s | 237 s |
 
 The code figures average the three code tasks. The UI track remains separate because browser verification and responsive work represent a different type of workload.
+
+![Northstar evidence scorecard](assets/scorecard.svg)
+
+*Figure 3. All arms passed their visible task runs. The benchmark did not collect a blind quality score.*
 
 Neon Solo was fastest on all four tasks in the second repetition. Neon–Helium Swarm was about 18 percent faster than homogeneous Neon Swarm on the code tasks. It was still about 51 percent slower than Solo on those tasks.
 
@@ -57,6 +61,12 @@ The Neon Swarm UI run took 610 seconds. Neon Solo took 313 seconds and Neon–He
 Absolute runtimes varied between repetitions. Neon Swarm was still the slowest completed arm on all three code tasks in both rounds. Solo and Neon–Helium Swarm exchanged places on individual tasks. That supports a cautious conclusion about coordination overhead. It does not establish a universal winner between Solo and Hybrid.
 
 The second Neon Swarm UI run completed successfully, but took 610 seconds. The first UI timeout and this runtime should be documented as an operational risk. They do not prove general UI inferiority for the model.
+
+## What counts as a score here
+
+All three arms completed 4 of 4 visible task runs successfully. That is a 100 percent visible pass rate for each arm. It is an outcome score for the checks we ran, not a general quality score.
+
+The benchmark did not collect a blind reviewer score. We therefore do not assign one after the fact. The visible code-test averages show verification breadth, while the missing blind score remains an explicit measurement gap.
 
 ## What the swarm did add
 

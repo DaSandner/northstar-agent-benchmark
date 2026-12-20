@@ -41,13 +41,13 @@ Neon Swarm also timed out on UI in the first pilot.
 That is a latency and robustness signal.
 
 **5/7**
-Swarms produced more focused regression tests and independent verifier steps.
+All 12 runs passed their reported visible checks. That is 4/4 per arm, or a 100% visible pass rate.
 
-That suggests more verification effort.
-
-It does not prove a quality gain. Agents write different numbers of visible tests, and we still need hidden acceptance tests.
+That is an acceptance result, not a general quality score. We did not collect a blind reviewer score.
 
 **6/7**
+Swarms also ran more visible verification tests on average.
+
 What we could not measure reliably:
 
 • complete input and output tokens
