@@ -4,14 +4,62 @@
   "base_commit_required": true,
   "repetitions": 2,
   "arms": [
-    {"id": "neon-solo", "coordinator": "gemini-4-neon", "workers": ["gemini-4-neon"], "parallel": false},
-    {"id": "neon-swarm", "coordinator": "gemini-4-neon", "workers": ["gemini-4-neon"], "parallel": true},
-    {"id": "neon-helium-swarm", "coordinator": "gemini-4-neon", "workers": ["gemini-helium"], "parallel": true}
+    {
+      "id": "neon-solo",
+      "coordinator": "gemini-4-neon",
+      "workers": [
+        "gemini-4-neon"
+      ],
+      "parallel": false
+    },
+    {
+      "id": "neon-swarm",
+      "coordinator": "gemini-4-neon",
+      "workers": [
+        "gemini-4-neon"
+      ],
+      "parallel": true
+    },
+    {
+      "id": "neon-helium-swarm",
+      "coordinator": "gemini-4-neon",
+      "workers": [
+        "gemini-helium"
+      ],
+      "parallel": true
+    }
   ],
   "tasks": [
-    {"id": "task-001", "type": "parallelizable", "prompt": "tasks/task-001.md", "public_tests": "public-tests/task-001"},
-    {"id": "task-002", "type": "sequential-debugging", "prompt": "tasks/task-002.md", "public_tests": "public-tests/task-002"},
-    {"id": "task-003", "type": "multimodule-refactor", "prompt": "tasks/task-003.md", "public_tests": "public-tests/task-003"}
+    {
+      "id": "task-001",
+      "type": "parallelizable",
+      "prompt": "tasks/task-001.md",
+      "public_tests": "public-tests/task-001",
+      "evaluator_command": "python3 -m unittest discover -s tests -v"
+    },
+    {
+      "id": "task-002",
+      "type": "sequential-debugging",
+      "prompt": "tasks/task-002.md",
+      "public_tests": "public-tests/task-002",
+      "evaluator_command": "python3 -m unittest discover -s tests -v"
+    },
+    {
+      "id": "task-003",
+      "type": "multimodule-refactor",
+      "prompt": "tasks/task-003.md",
+      "public_tests": "public-tests/task-003",
+      "evaluator_command": "python3 -m unittest discover -s tests -v"
+    }
   ],
-  "review": {"blind": true, "reviewers": ["astra", "opus-or-fable"], "rubric_scale": 5}
+  "review": {
+    "blind": true,
+    "reviewers": [
+      "astra",
+      "opus-or-fable"
+    ],
+    "rubric_scale": 5
+  },
+  "target_repo": "fictive-project",
+  "baseline_note": "Fictional Northstar project. Commit this directory before starting agent runs."
 }

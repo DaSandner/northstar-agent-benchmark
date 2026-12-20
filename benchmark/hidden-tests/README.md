@@ -1,3 +1,3 @@
-# Hidden acceptance tests
+# Hidden tests
 
-Evaluator-only. In a real run, keep this directory in a separate access-controlled checkout or inject it after the agent terminates. Never mount it read-write inside an agent worktree.
+These are evaluator-only. Keep them outside agent worktrees during real runs. They should cover ranking ties, invalid snapshots, local-note preservation, unknown statuses, JSON serialization, and mutation checks.

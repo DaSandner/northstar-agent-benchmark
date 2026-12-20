@@ -1,15 +1,22 @@
-# Task 001
-
-Status: TEMPLATE — replace this task with a frozen, concrete task before the first measurement.
+# Task 001 — Northstar project search ranking
 
 ## Goal
-Describe the user-visible result in precise terms.
+Improve `fictive-project/northstar/search.py` so `rank_projects(projects, query)` returns a deterministic, useful ranking.
 
-## Constraints
-List compatibility, API, and scope constraints.
+Ranking rules, in order, are exact name match, name prefix match, name substring match, exact tag match, and tag substring match. Matching is case-insensitive. Preserve input order for ties. Empty queries return a copy of the input list. Do not mutate the input list or project objects.
+
+## Scope
+Work primarily in `fictive-project/northstar/search.py` and focused tests. Keep the public function signature stable.
 
 ## Acceptance behavior
-List observable behaviors. Do not reveal hidden test implementation.
+- All five match classes rank in the stated order.
+- Case and whitespace handling are deterministic.
+- Ties preserve input order.
+- No-match and empty-query behavior are correct.
+- Inputs remain unchanged.
 
 ## Allowed commands
-List commands and tools available to the agent.
+```sh
+cd fictive-project
+python3 -m unittest discover -s tests -v
+```
