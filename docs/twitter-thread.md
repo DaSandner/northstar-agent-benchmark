@@ -1,70 +1,70 @@
-# Twitter-Thread
+# Twitter Thread
 
 **1/7**
-Was bringt ein Swarm wirklich?
+What does a swarm really add?
 
-Wir haben drei Ausführungsstrategien in einem kleinen, fiktiven Northstar-Benchmark verglichen:
+We compared three execution strategies in a small fictional Northstar benchmark:
 
 • Neon Solo
 • Neon Swarm
 • Neon–Helium Swarm
 
-Vier Aufgaben, frische Worktrees, zwei Code-Tracks plus UI.
+Four tasks, fresh worktrees, three code tasks plus a UI track.
 
 **2/7**
-Das Ergebnis der zweiten Wiederholung ist klar:
+The result from repetition two is clear:
 
-Neon Solo war am schnellsten.
+Neon Solo was fastest.
 
-Durchschnittliche Laufzeit über vier Aufgaben:
+Average runtime across four tasks:
 
 • Solo: 175 s
 • Neon Swarm: 330 s
 • Neon–Helium Swarm: 237 s
 
 **3/7**
-Bei den drei Code-Aufgaben lag Neon–Helium Swarm rund 18 % unter Neon Swarm.
+Across the three code tasks, Neon–Helium Swarm was about 18% faster than Neon Swarm.
 
-Trotzdem blieb der hybride Swarm rund 51 % langsamer als Solo.
+It was still about 51% slower than Solo.
 
-Der beste Swarm war also schneller als der homogene Swarm, aber kein Geschwindigkeitsgewinn gegenüber einem starken Einzelagenten.
+The best swarm was faster than the homogeneous swarm, but it did not beat a strong individual agent on throughput.
 
 **4/7**
-Der Unterschied war bei UI-Arbeit besonders sichtbar:
+The difference was especially visible on UI work:
 
 • Solo: 313 s
 • Neon Swarm: 610 s
 • Neon–Helium Swarm: 366 s
 
-Im ersten Pilot hatte Neon Swarm beim UI sogar einen Timeout.
+Neon Swarm also timed out on UI in the first pilot.
 
-Das ist ein Latenz- und Robustheitssignal.
+That is a latency and robustness signal.
 
 **5/7**
-Swarms erzeugten mehr fokussierte Regressionstests und unabhängige Verifier-Schritte.
+Swarms produced more focused regression tests and independent verifier steps.
 
-Das spricht für mehr Verifikationsaufwand.
+That suggests more verification effort.
 
-Es beweist keinen Qualitätsgewinn, weil die Agenten unterschiedlich viele sichtbare Tests schreiben und uns noch verdeckte Akzeptanztests fehlen.
+It does not prove a quality gain. Agents write different numbers of visible tests, and we still need hidden acceptance tests.
 
 **6/7**
-Was wir noch nicht sauber messen konnten:
+What we could not measure reliably:
 
-• vollständige Input- und Output-Token
-• Reasoning-Token
-• numerische Quota-Einheiten
+• complete input and output tokens
+• reasoning tokens
+• numeric quota units
 
-Quota war nur als grober, geteilter Restwert sichtbar.
+Quota was only visible as a coarse, shared remaining percentage.
 
-Deshalb veröffentlichen wir keine Token- oder Kostenbehauptung.
+So we make no token or cost claims.
 
 **7/7**
-Fazit:
+Conclusion:
 
-Solo ist am schnellsten.
-Neon–Helium ist der stärkere Swarm.
-Der Vorteil liegt bisher bei der Verifikationsbreite.
+Solo was fastest.
+Neon–Helium was the stronger swarm.
+The current swarm advantage is verification breadth.
 
-Nächster Schritt: verdeckte Tests, blinde UI-Bewertung, vollständige Telemetrie.
+Next step: hidden tests, blind UI evaluation, and complete provider telemetry.
 
 https://github.com/DaSandner/northstar-agent-benchmark

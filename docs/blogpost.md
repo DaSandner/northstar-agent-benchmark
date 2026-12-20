@@ -1,99 +1,99 @@
-# Was bringt ein Swarm wirklich?
+# What Does a Swarm Really Add?
 
-## Ein kontrollierter Vergleich von Neon Solo, Neon Swarm und Neon–Helium Swarm
+## A controlled comparison of Neon Solo, Neon Swarm, and Neon–Helium Swarm
 
-Swarms versprechen mehr Parallelität, mehr Prüfung und bessere Ergebnisse. Das klingt plausibel. Bei kleinen Aufgaben kann die Koordination aber mehr Zeit kosten, als sie spart.
+Swarms promise more parallelism, more verification, and better results. That sounds plausible. On small tasks, coordination can also cost more time than it saves.
 
-Wir haben diese Spannung in einem kleinen, fiktiven Benchmark untersucht. Die Frage war nicht, welcher Ansatz allgemein das beste Modell ist. Wir wollten messen, wie sich drei Ausführungsstrategien unter denselben Aufgabenbedingungen verhalten.
+We examined that tension in a small fictional benchmark. The goal was not to identify the best model in general. We measured how three execution strategies behaved under the same task conditions.
 
-## Das Ergebnis vorweg
+## The result up front
 
-**Neon Solo war in dieser Wiederholung am schnellsten. Neon–Helium Swarm war der schnellere Swarm. Der zusätzliche Swarm-Aufwand zeigte sich als mehr Verifikationsarbeit, aber noch nicht als nachgewiesener Qualitätsgewinn.**
+**Neon Solo was fastest in this repetition. Neon–Helium Swarm was the faster swarm. The swarm's extra effort appeared as more verification work, but not yet as a demonstrated quality gain.**
 
-Das Ergebnis beschreibt diesen Benchmark. Es ist keine allgemeine Rangliste für Agentensysteme.
+This result describes this benchmark. It is not a general ranking of agent systems.
 
-## Versuchsaufbau
+## Benchmark setup
 
-Wir verwendeten ein fiktives Projekt namens Northstar mit vier eingefrorenen Aufgaben.
+We used a fictional project called Northstar with four frozen tasks.
 
-- Drei Aufgaben deckten Code-Arbeit ab
-- Eine Aufgabe bildete einen responsiven UI-Track ab
-- Jede Ausführung startete in einem frischen Worktree
-- Die UI-Aufgabe wurde bei 1280×800 und 390×844 geprüft
-- Die zweite Wiederholung umfasste zwölf Läufe
+- Three tasks covered code work
+- One task covered a responsive UI track
+- Every run started in a fresh worktree
+- The UI task was checked at 1280×800 and 390×844
+- The second repetition included twelve runs
 
-Verglichen wurden drei Arme.
+We compared three arms.
 
-- **Neon Solo** mit einem einzelnen Gemini-4-Neon-Agenten
-- **Neon Swarm** mit einem Neon-Koordinator und Neon-Workern
-- **Neon–Helium Swarm** mit einem Neon-Koordinator und Helium-Workern
+- **Neon Solo** with one Gemini 4 Neon agent
+- **Neon Swarm** with a Neon coordinator and Neon workers
+- **Neon–Helium Swarm** with a Neon coordinator and Helium workers
 
-Alle zwölf Läufe bestanden ihre gemeldeten sichtbaren Prüfungen. Die Kandidaten blieben in ihren isolierten Worktrees. Die sichtbaren Testzahlen stammen aus den jeweiligen Läufen und sind deshalb kein einheitlicher Qualitätsscore.
+All twelve runs passed their reported visible checks. The candidates stayed in isolated worktrees. Visible test counts came from each run and therefore do not form a common quality score.
 
-## Die Laufzeiten
+## The runtimes
 
-| Arm | Code-Aufgaben im Mittel | UI-Aufgabe | Alle vier Aufgaben im Mittel |
+| Arm | Code tasks on average | UI task | All four tasks on average |
 | --- | ---: | ---: | ---: |
 | Neon Solo | 129 s | 313 s | 175 s |
 | Neon Swarm | 237 s | 610 s | 330 s |
 | Neon–Helium Swarm | 194 s | 366 s | 237 s |
 
-Die Code-Werte mitteln die drei Code-Aufgaben. Der UI-Track bleibt separat sichtbar, weil Browserprüfung und responsive Arbeit eine andere Arbeitsform darstellen.
+The code figures average the three code tasks. The UI track remains separate because browser verification and responsive work represent a different type of workload.
 
-Neon Solo war in der zweiten Wiederholung bei allen vier Aufgaben am schnellsten. Neon–Helium Swarm lag bei den Code-Aufgaben rund 18 Prozent unter der Laufzeit des homogenen Neon Swarm. Gegenüber Solo blieb der hybride Swarm bei den Code-Aufgaben rund 51 Prozent langsamer.
+Neon Solo was fastest on all four tasks in the second repetition. Neon–Helium Swarm was about 18 percent faster than homogeneous Neon Swarm on the code tasks. It was still about 51 percent slower than Solo on those tasks.
 
-Beim UI-Track dauerte Neon Swarm 610 Sekunden. Neon Solo benötigte 313 Sekunden und Neon–Helium Swarm 366 Sekunden. Im ersten Pilot hatte der homogene Neon-UI-Lauf noch einen Timeout. Die beiden Beobachtungen zusammen ergeben ein klares Latenz- und Robustheitssignal.
+The Neon Swarm UI run took 610 seconds. Neon Solo took 313 seconds and Neon–Helium Swarm took 366 seconds. The homogeneous Neon UI run also timed out in the first pilot. Together, these observations indicate a latency and robustness risk.
 
-## Was sich über zwei Wiederholungen hält
+## What holds across the two repetitions
 
-Die absoluten Laufzeiten schwanken. Bei den drei Code-Aufgaben war Neon Swarm in beiden Runden der langsamste abgeschlossene Arm. Solo und Neon–Helium Swarm wechselten sich bei einzelnen Aufgaben ab. Das stützt eine vorsichtige Aussage über Koordinationsaufwand. Es bestimmt keinen universellen Sieger zwischen Solo und Hybrid.
+Absolute runtimes varied between repetitions. Neon Swarm was still the slowest completed arm on all three code tasks in both rounds. Solo and Neon–Helium Swarm exchanged places on individual tasks. That supports a cautious conclusion about coordination overhead. It does not establish a universal winner between Solo and Hybrid.
 
-Der zweite Neon-Swarm-UI-Lauf wurde erfolgreich abgeschlossen, blieb aber mit 610 Sekunden sehr lang. Das erste UI-Timeout und diese Laufzeit sollten als Betriebsrisiko dokumentiert werden. Sie belegen keine generelle UI-Unterlegenheit des Modells.
+The second Neon Swarm UI run completed successfully, but took 610 seconds. The first UI timeout and this runtime should be documented as an operational risk. They do not prove general UI inferiority for the model.
 
-## Was der Swarm zusätzlich getan hat
+## What the swarm did add
 
-Die Swarm-Läufe erzeugten mehr fokussierte Regressionstests und führten unabhängige Verifier-Schritte aus. Bei den drei Code-Aufgaben lagen die sichtbaren Testzahlen in der zweiten Wiederholung im Mittel bei 13,7 für Neon Swarm und 12,7 für Neon–Helium Swarm. Neon Solo lag bei 10,7.
+The swarm runs produced more focused regression tests and ran independent verifier steps. Across the three code tasks in repetition two, the visible test counts averaged 13.7 for Neon Swarm and 12.7 for Neon–Helium Swarm. Neon Solo averaged 10.7.
 
-Das ist ein Hinweis auf mehr Verifikationsaufwand. Es ist kein direkter Qualitätsbeweis. Die Agenten schreiben unterschiedlich viele Tests. Sichtbare Tests ersetzen außerdem keine verdeckten Akzeptanztests und keine unabhängige Bewertung.
+That suggests more verification effort. It is not direct evidence of higher quality. Agents write different numbers of tests. Visible tests also do not replace hidden acceptance tests or independent evaluation.
 
-## Was wir noch nicht messen konnten
+## What we could not measure yet
 
-Vollständige Input-, Output- und Reasoning-Token waren für die Coordinator- und Worker-Läufe nicht verfügbar. Teilweise waren grobe Quota-Restwerte sichtbar.
+Complete input, output, and reasoning token counts were unavailable for the coordinator and worker runs. Coarse quota remaining values were available in some runs.
 
-- Neon Swarm UI meldete 80 Prozent zu Beginn und 72 Prozent am Ende
-- Neon–Helium Swarm UI meldete 79 Prozent zu Beginn und 72 Prozent am Ende
+- Neon Swarm UI reported 80 percent at the start and 72 percent at the end
+- Neon–Helium Swarm UI reported 79 percent at the start and 72 percent at the end
 
-Diese Werte sind ein zeitabhängiges, geteiltes Provider-Signal. Sie bilden keine numerischen Verbrauchseinheiten ab. Der Benchmark erlaubt deshalb Aussagen über Laufzeit und sichtbare Verifikation. Aussagen über Token-Effizienz oder Kosten wären mit diesen Daten nicht belastbar.
+These values are a time-sensitive, shared provider signal. They do not represent numeric consumption units. The benchmark therefore supports runtime and visible-verification comparisons. It does not support reliable claims about token efficiency or cost.
 
-## Unsere Interpretation
+## Our interpretation
 
-Ein Swarm war in diesem Setup ein Verifikationsmuster mit zusätzlichem Zeitaufwand. Er war kein automatischer Geschwindigkeitsgewinn.
+In this setup, a swarm was a verification pattern with additional time overhead. It was not an automatic speed improvement.
 
-Der homogene Swarm war bei kleinen, klar abgegrenzten Aufgaben am langsamsten. Der hybride Swarm reduzierte diesen Nachteil, blieb aber hinter dem Solo-Agenten. Die naheliegende Erklärung ist Koordinationsaufwand durch Aufgabenverteilung, Rückfragen, Zusammenführung und Verifikation. Der Benchmark misst diese Overhead-Komponenten noch nicht separat.
+The homogeneous swarm was slowest on small, clearly bounded tasks. The hybrid swarm reduced that disadvantage while still trailing the Solo agent. The most plausible explanation is coordination overhead from task assignment, questions, integration, and verification. This benchmark does not yet measure those overhead components separately.
 
-Für kleine Aufgaben mit einem klaren Änderungsbereich spricht dieses Ergebnis für einen starken Solo-Agenten mit gezielter Prüfung. Für größere oder riskantere Aufgaben kann der zusätzliche Verifikationsaufwand eines Swarms sinnvoll sein, wenn die Aufgabe genug Parallelität und genügend Fehlerkosten bietet.
+For small tasks with a clear change surface, these results favor a strong Solo agent with targeted review. For larger or riskier tasks, a swarm's additional verification effort may still be worthwhile when the task has enough parallelism and the cost of errors is high enough.
 
-## Was der nächste Benchmark braucht
+## What the next benchmark needs
 
-Der nächste Lauf sollte drei Ergänzungen enthalten.
+The next round should add three things.
 
-1. Providerseitige Tokenexporte für jeden Coordinator und Worker
-2. Verdeckte Akzeptanztests, die der ausführende Agent nicht einsehen kann
-3. Eine blinde UI-Bewertung mit derselben Rubrik für alle drei Arme
+1. Provider-level token exports for every coordinator and worker
+2. Hidden acceptance tests that the executing agent cannot inspect
+3. A blind UI evaluation using the same rubric for all three arms
 
-Erst dann lässt sich beurteilen, ob die zusätzliche Verifikationsarbeit eines Swarms ihren Preis in Token, Quota und Laufzeit rechtfertigt.
+Only then can we assess whether a swarm's additional verification work justifies its cost in tokens, quota, and runtime.
 
-## Fazit
+## Conclusion
 
-Für diesen kleinen fiktiven Benchmark lautet die vorläufige Zusammenfassung:
+For this small fictional benchmark, the preliminary summary is:
 
-- **Solo war am schnellsten.**
-- **Neon–Helium war der bessere Swarm-Ansatz.**
-- **Der sichtbare Swarm-Vorteil lag bei der Verifikationsbreite, nicht bei der Durchlaufzeit.**
-- **Token- und Kostenaussagen brauchen bessere Provider-Telemetrie.**
+- **Solo was fastest.**
+- **Neon–Helium was the stronger swarm approach.**
+- **The visible swarm advantage was verification breadth, not throughput.**
+- **Token and cost claims require better provider telemetry.**
 
-Der nächste sinnvolle Schritt ist deshalb kein größerer Claim. Es ist eine Messrunde mit vollständiger Telemetrie, verdeckten Tests und einer blinden UI-Bewertung.
+The next useful step is not a larger claim. It is another measurement round with complete telemetry, hidden tests, and a blind UI evaluation.
 
 ---
 
-*Methodik und Rohdaten stehen im [Northstar-Repository](https://github.com/DaSandner/northstar-agent-benchmark).*
+*Methodology and raw data are available in the [Northstar repository](https://github.com/DaSandner/northstar-agent-benchmark).*
