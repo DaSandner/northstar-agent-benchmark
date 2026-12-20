@@ -24,6 +24,10 @@ We used a fictional project called Northstar with four frozen tasks.
 
 We compared three arms.
 
+![Northstar benchmark structure](assets/benchmark-setup.svg)
+
+*Figure 2. Each task ran from the same frozen setup in an isolated worktree.*
+
 - **Neon Solo** with one Gemini 4 Neon agent
 - **Neon Swarm** with a Neon coordinator and Neon workers
 - **Neon–Helium Swarm** with a Neon coordinator and Helium workers
@@ -31,6 +35,10 @@ We compared three arms.
 All twelve runs passed their reported visible checks. The candidates stayed in isolated worktrees. Visible test counts came from each run and therefore do not form a common quality score.
 
 ## The runtimes
+
+![Average runtime by execution arm](assets/runtime-comparison.svg)
+
+*Figure 1. Average runtime in seconds for repetition two. Lower is faster.*
 
 | Arm | Code tasks on average | UI task | All four tasks on average |
 | --- | ---: | ---: | ---: |
