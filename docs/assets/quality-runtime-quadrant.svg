@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Quality and runtime quadrant</title>
+<desc id="desc">Scatter plot of acceptance-based quality score versus average runtime. All three arms score 100 out of 100, with Neon Solo at 175 seconds, Neon–Helium Swarm at 237 seconds, and Neon Swarm at 330 seconds.</desc>
+<rect width="1200" height="650" fill="#fbfaf7"/>
+<text x="70" y="58" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="700" fill="#172033">Quality score vs. runtime</text>
+<text x="70" y="89" font-family="Inter,Arial,sans-serif" font-size="16" fill="#697386">Repetition 2 · acceptance score only · higher score is better, lower runtime is faster</text>
+<rect x="110" y="125" width="470" height="370" fill="#e6f4e9"/>
+<rect x="580" y="125" width="470" height="370" fill="#f4f0e9"/>
+<line x1="110" y1="495" x2="1050" y2="495" stroke="#7c8798" stroke-width="2"/><line x1="110" y1="125" x2="110" y2="495" stroke="#7c8798" stroke-width="2"/>
+<line x1="580" y1="125" x2="580" y2="495" stroke="#c9ced7" stroke-width="2" stroke-dasharray="6 7"/>
+<text x="145" y="157" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#28734d">Faster region</text>
+<text x="790" y="157" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#697386">Slower region</text>
+<text x="78" y="132" font-family="Inter,Arial,sans-serif" font-size="14" fill="#697386">100</text><text x="70" y="499" font-family="Inter,Arial,sans-serif" font-size="14" fill="#697386">95</text>
+<text x="110" y="530" font-family="Inter,Arial,sans-serif" font-size="14" fill="#697386">100 s</text><text x="550" y="530" font-family="Inter,Arial,sans-serif" font-size="14" fill="#697386">225 s</text><text x="1015" y="530" font-family="Inter,Arial,sans-serif" font-size="14" fill="#697386">350 s</text>
+<text x="580" y="590" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Average runtime per arm (seconds)</text>
+<text transform="translate(24 310) rotate(-90)" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" fill="#172033">Acceptance-based quality score</text>
+<line x1="110" y1="170" x2="1050" y2="170" stroke="#b6c0cd" stroke-width="2" stroke-dasharray="5 6"/>
+<circle cx="392" cy="170" r="11" fill="#237a78" stroke="#fff" stroke-width="4"/><text x="410" y="158" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#172033">Neon Solo · 175 s</text>
+<circle cx="626" cy="170" r="11" fill="#8b5fbf" stroke="#fff" stroke-width="4"/><text x="646" y="197" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#172033">Neon–Helium · 237 s</text>
+<circle cx="860" cy="170" r="11" fill="#d4774c" stroke="#fff" stroke-width="4"/><text x="880" y="158" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#172033">Neon Swarm · 330 s</text>
+<text x="110" y="625" font-family="Inter,Arial,sans-serif" font-size="14" fill="#697386">All three arms tie at 100/100 because the score uses four visible task outcomes.</text>
+</svg>

@@ -52,6 +52,10 @@ The code figures average the three code tasks. The UI track remains separate bec
 
 *Figure 3. Acceptance-based quality score and observed verification activity. Higher is better for the score.*
 
+![Quality score versus runtime quadrant](assets/quality-runtime-quadrant.svg)
+
+*Figure 4. Quality-runtime quadrant. The score ties because all arms passed the four visible tasks.*
+
 Neon Solo was fastest on all four tasks in the second repetition. Neon–Helium Swarm was about 18 percent faster than homogeneous Neon Swarm on the code tasks. It was still about 51 percent slower than Solo on those tasks.
 
 The Neon Swarm UI run took 610 seconds. Neon Solo took 313 seconds and Neon–Helium Swarm took 366 seconds. The homogeneous Neon UI run also timed out in the first pilot. Together, these observations indicate a latency and robustness risk.
